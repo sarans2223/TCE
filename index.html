@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TCE Mess Menu Portal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav">
+        <div class="brand">
+          <div class="brand-title">TCE Mess Menu Portal</div>
+          <div class="brand-sub">Thiagarajar College of Engineering, Madurai</div>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#today">Today's Menu</a></li>
+          <li><a href="#search">Menu Search</a></li>
+        </ul>
+        <button class="mode-toggle" id="modeToggle" aria-label="Toggle dark mode">
+          <span id="modeIcon">🌙</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Thiagarajar College of Engineering</p>
+          <h1>Madurai — Mess Menu Portal</h1>
+          <p class="hero-tagline">Check your daily mess menu quickly and easily.</p>
+          <button class="cta" id="todayBtn">📅 View Today's Menu</button>
+        </div>
+      </section>
+
+      <section id="today" class="section">
+        <div class="card search-card" id="search">
+          <h2>Menu Search</h2>
+          <div class="form-grid">
+            <label>
+              <span>Select Date</span>
+              <input type="date" id="menuDate" />
+            </label>
+            <label>
+              <span>Meal Time</span>
+              <select id="mealTime">
+                <option value="breakfast">☀️ Breakfast</option>
+                <option value="lunch">🍱 Lunch</option>
+                <option value="snacks">🧃 Snacks</option>
+                <option value="dinner">🌙 Dinner</option>
+              </select>
+            </label>
+            <button class="view-btn" id="viewMenuBtn">View Menu</button>
+          </div>
+        </div>
+
+        <div class="card result-card" id="resultCard" aria-live="polite">
+          <div class="result-header" id="resultHeader"></div>
+          <div class="result-body" id="resultBody"></div>
+          <div class="result-loading" id="resultLoading">
+            <div class="spinner"></div>
+            <span>Loading menu...</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© 2026 TCE Mess Menu Portal — Thiagarajar College of Engineering, Madurai</div>
+      <div class="footer-credit">Developed by Sanjay V | 1st Year IT | Roll No: 608932</div>
+    </footer>
+
+    <script src="data/messMenu.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
